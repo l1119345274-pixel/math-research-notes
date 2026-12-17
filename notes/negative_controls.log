@@ -1,0 +1,9 @@
+REJECTED 004 normalized mass transfer at assert bound>goal
+REJECTED 022 one extra configuration at assert objective(old)==expected
+REJECTED 100 one extra configuration at assert objective(old)==expected
+REJECTED 039 insufficient Fourier correction at z+lam*w1>0
+REJECTED 055 changed weight using 055_verify.py at assert min(v[:-d*d])
+REJECTED 055 changed weight using 055_independent.py at assert min(poly[:-d*d])
+REJECTED 076 one sign reversed at assert h+err <
+REJECTED 097 increased target exponent at 10**36*gap>270000*F*Q
+PASS: all 8 modified copies were rejected at the designated inequalities.

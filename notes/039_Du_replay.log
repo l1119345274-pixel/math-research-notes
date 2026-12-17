@@ -1,0 +1,23 @@
+=== C_93a Unified Verifier (cert_c93a_k150_t0_960.json) ===
+  cert SHA-256:    5506207b3f5866a5e56e341c42937632ea6ddc62cf0f6a998c6ac01f73bdf904
+  parameters:      K=150 dyadic even-Laguerre modes, T0=960, t1=1906820502143/1000000000000, tc=1906884279970892581/1000000000000000000
+  Machin pi check: PI_LO = 6283185307179586476925286766559/2000000000000000000000000000000 < pi (30-term Machin exact Fraction enclosure)
+  bound check:     t1/(2*PI_LO) in [0.303479908505028453144, 0.303479908505028453145] <= U = 60695981701005691/200000000000000000 in [0.303479908505028455, 0.303479908505028455]
+  improvement:     below [LaV2026] by [7.89781e-06, 7.89782e-06]; below [BCK2026] by [1.01505e-05, 1.01506e-05]
+  [CHECK 1 EXACT INTEGER TAIL D > 0 ON [960, inf)] PASS (deg=298, Descartes B=1200, VCA cells=14, 84.44s)
+  [CHECK 2 EXACT Q(0) = F(0) < 0] PASS (Q(0) in [-2.0000000e-08, -1.9999999e-08])
+  [CHECK 3 EXACT Q(t1) > 0 (=> F(r1) = exp(-t1/2)*Q(t1) > 0)] PASS (Q(t1) in [1.0502447e-07, 1.0502448e-07], 2.59s)
+  [CHECK 4 FLINT ROOT ISOLATION D > 0 ON [960, inf)] PASS ({'deg': 298, 'isolated_roots': 298, 'real_roots_ge_T0': 0})
+  [CHECK 5 ARB COMPACT ZONE Q(t) > 0 ON [1906820502143/1000000000000, 960]] PASS (intervals=47, subchecks=3226, max_prec=11603b, min_lb=3.990e-08, 25.04s)
+  [NC PASS] NC1a duplicate JSON key -> REJECTED
+  [NC PASS] NC1b native JSON float -> REJECTED
+  [NC PASS] NC1c JSON NaN constant -> REJECTED
+  [NC PASS] NC2 lowered T0=3 tail dip (Descartes/VCA) -> REJECTED
+  [NC PASS] NC3 leading coefficient sign flip -> REJECTED
+  [NC PASS] NC4 overclaimed U < t1/(2*PI_LO) -> REJECTED
+  [NC PASS] NC5 tampered BCK-degree-16384.json SHA-256 -> REJECTED
+  [NC PASS] NC6a scaled g*(17/16) gives F(0) > 0 -> REJECTED
+  [NC PASS] NC6b shrunk t1 - 1e-6 gives F(t1_bad) < 0 -> REJECTED
+  [NC PASS] NC7 lowered T0=3 tail dip (FLINT roots) -> REJECTED
+  [NC PASS] NC8 interior planted dip at t*=7/2 inside [3, 7] (endpoints > 0; Arb catches) -> REJECTED
+OVERALL (FULL-DOMAIN EXACT + FLINT/ARB): PASS (253.34s)

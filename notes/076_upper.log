@@ -1,0 +1,8 @@
+All 21 local sums over the 6 admissible orientations cancel term by term.
+Row norm bound 17204934954201120
+Matching degree 1 local orbits 7 rank 4 kernel dimension 3
+Matching degree 2 local orbits 23 rank 13 kernel dimension 10
+Matching degree 3 local orbits 20 rank 12 kernel dimension 8
+Test expectation -18137943362860727970669986538296987/33230699894622883600224910535345244 residual bound 9425814164651811261983/83076749736557209000562276338363110
+Floor E*10^16 -5458188789395814 upper error*10^16 1135
+PASS: no real coefficients in this class yield a cluster bound above -0.5458188789394.
