@@ -1,12 +1,14 @@
 # Math Research Notes
 
-Twenty AI-assisted research drafts in mathematics, theoretical computer science and mathematical physics. The proofs are in Chinese. This page gives an English guide to the questions and the computations.
+## A Study of 20 Open Problems in Mathematics
+
+These AI-assisted notes explore 20 questions drawn from open problems in mathematics, theoretical computer science and mathematical physics. Each note examines a special case or a bound. The proofs are in Chinese, with an English index and reproducible calculations.
 
 [中文目录与复算说明](notes/README.md) · [Offline reader](https://github.com/l1119345274-pixel/math-research-notes/releases/download/v1.0.0/Math-Research-Notes.html) · [Release files](https://github.com/l1119345274-pixel/math-research-notes/releases/tag/v1.0.0) · [Sources and licenses](CREDITS.md)
 
 **Review status.** These drafts have not been independently peer reviewed or formalized in Lean. Six focus on structural results in specified models and fourteen on bounds or precision relative to cited benchmarks. Several share an argument. Novelty and current record status are unconfirmed.
 
-这里收录 20 份研究草稿。每篇列出假设、证明与比较对象。运行程序可以核对其中的有限计算，解析论证仍需逐步审阅。题号沿用原题库，部分题只处理母问题的特定情形。
+这 20 份研究草稿围绕数学、理论计算机科学和数学物理中的开放问题展开。每篇列出假设、证明与比较对象。运行程序可以核对其中的有限计算，解析论证仍需逐步审阅。题号沿用原题库，部分题只处理母问题的特定情形。
 
 ## A first example
 
