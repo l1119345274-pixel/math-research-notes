@@ -1,0 +1,23 @@
+THIRD-PARTY NOTICES AND ATTRIBUTION
+
+1. Base Witness Data (`upper-bound-exact/BCK-degree-16384.json`)
+   - Source: BCK Sign Uncertainty Lean 4 Project, "A Lean 4 upper bound for the
+     one-dimensional sign uncertainty constant", version 1.0.0 (2026).
+     DOI: 10.5281/zenodo.24581721
+     Repository: https://github.com/Hallllllll/bck-sign-uncertainty-1d-lean4/tree/v1.0.0
+   - SHA-256: ae71adf610b66f2742021b8abcb7fb0156d79936db44b727eee18fe4891213a8
+   - License: Apache License, Version 2.0 (see `THIRD_PARTY_LICENSES/APACHE-2.0-BCK2026.txt`).
+   - Modification status: Redistributed unmodified, byte-for-byte identical to upstream v1.0.0.
+   - Mathematical dependency: Positivity of the base polynomial P(t) >= 0 on [960, inf)
+     relies conditionally on the upstream Lean 4 tail proof inside
+     `NextProof.projected_rational_upper` of [BCK2026] (v1.0.0) for this SHA-256
+     pinned witness file.
+
+2. Mathematical Methodology Credit (`[LaV2026]`)
+   - Alexander LaVerdi, "Upper bound C_93 <= 60697561264267627/200000000000000000
+     = 0.303487806321338135 via dyadic Laguerre perturbation" (2026),
+     https://github.com/alexanderlvdi/verified-results/tree/fbfaaf3b7cd3bfb419db6e7885b531a00d528b8b/24-sign-uncertainty-c93.
+   - Credited for introducing the low-degree dyadic even-Laguerre perturbation and
+     compact-zone Arb Taylor-shift verification framework built on [BCK2026].
+   - The unified verification script in this package (`upper-bound-exact/verify_c93a.py`)
+     was written from scratch for this deliverable.
