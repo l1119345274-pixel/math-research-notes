@@ -1,0 +1,19 @@
+=== Tao Row 93a Dual-Backend Verifier ===
+Certificate: 039_sonny/cert_93a.json (SHA-256: 470baf14133a9b2e20428ab8b6d5bbf9dd619fb81d7f9bb0300d320ade434cd2)
+AST audit: ast.Assert == 0 (PASS)
+[Arb-256] PASS in 110.68s | g(0)=-3.558098e-04 (<0) | M_tail=+1.064e-07 (>0 on [210, inf)) | blocks=319, jets=5092, poly_leaves=7015, max_pdepth=4, min_lb=+1.122e-10
+[Exact] r = 27537/50000 (0.550740000000), U = 758286369/2500000000 (0.303314547600000), pairs = 3267
+[Exact] Live #1 [Kaw2026-93a] = 60682615193940551/200000000000000000 (0.303413075969703)
+[Exact] Improvement margin    = 19705673940551/200000000000000000 (+9.852836970275e-05)
+
+=== Running Adversarial Negative Controls ===
+  [CONTROL PASS] origin_positive_g0: REJECTED ([Arb] Origin negativity failed: g(0) = [399.9996441901833063325001231616719407905794955339669754484808076435034762 +/- 2.79e-71] is not strictly < 0)
+  [CONTROL PASS] tightened_radius_r_0.1: REJECTED ([Arb] Provably negative midpoint at x=0.1017857143: g_act(m)+E_B = [-3.75799856319650534223750500573907862278318867809457629406281181131838891 +/- 3.43e-72] < 0)
+  [CONTROL PASS] planted_interior_dip_x50: REJECTED ([Arb] Provably negative interior point at x=0.5562525000: P(d)+E_cell = [-0.00024958802940734642796077434763033084242343798805557824238841644437810 +/- 2.74e-72] < 0)
+  [CONTROL PASS] negative_tail_coeff: REJECTED (Tail coefficient c_T must be > 0, got -1/1000000)
+  [CONTROL PASS] violate_width_dominance: REJECTED (Dominance width invariant violated at j=0: a_T=1/600, a_j=10000, 1/a_T=600)
+  [CONTROL PASS] overclaimed_U_below_r2: REJECTED (Overclaimed bound: U = 303314547599/1000000000000 < r^2 = 758286369/2500000000)
+  [CONTROL PASS] too_small_tail_Y: REJECTED ([Arb] Analytic tail dominance failed at Y=180001/1000: M_tail = [-410.3917928744852351543771808213915424155467430013045799257754570829657549 +/- 1.75e-71])
+Negative controls: 7/7 planted mutations deterministically REJECTED.
+
+RESULT: PASS => UNCONDITIONAL C_93a = A_+(1)^2 <= 758286369/2500000000 = 0.303314547600000
