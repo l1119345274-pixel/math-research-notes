@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+*.so
+*.dylib
+.DS_Store
+/notes/data/*.gz

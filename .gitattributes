@@ -1,0 +1,6 @@
+# Keep exact bytes on checkout for the SHA-256 manifest.
+notes/** -text
+notes/*.html linguist-generated=true
+notes/039_sonny/** linguist-vendored=true
+notes/039_upstream/** linguist-vendored=true
+notes/latest/** linguist-vendored=true
